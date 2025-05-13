@@ -1,0 +1,20 @@
+----
+== ------------- Primer Programa y Repositorio de Git ----------------
+
+Programación orientada a objetos 
+
+Andrea Sánchez Rangel
+
+Profesor: Luis Guillermo Custodio Serrano
+
+09/05/2025
+
+----
+----- Introducción ------
+
+En este documento observaremos los pasos a seguir para poder crear un programa simple en Java, dentro de la terminal de Cmder
+
+
+
+
+
