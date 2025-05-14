@@ -86,7 +86,7 @@ Ya subimos todo a nuestro repositorio de GitHub
 
 
 === ----- Conclusión------
-En conclusión el uso de los distintos comandos nos permitió crear un programa sencillo en java dentro dela terminal Cmder y despues lobgramos subir esos archivos a nuestro repositorio en GitHub.
+En conclusión el uso de los distintos comandos nos permitió crear un programa sencillo en java dentro de la terminal Cmder y después logramos subir esos archivos a nuestro repositorio en GitHub.
 
 
 
